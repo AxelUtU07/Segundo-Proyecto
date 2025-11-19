@@ -1,0 +1,115 @@
+h1.titulo_uno {
+    color: rgb(88, 87, 87);
+    font-weight: 700;
+}
+
+th#dia {
+    color: rgb(0, 0, 0);
+}
+
+#unidad {
+    color: rgb(23, 243, 3);
+}
+
+td#Lunes {
+    color: rgb(255, 0, 34);
+}
+
+#Martes {
+    color: rgb(250, 100, 0);
+}
+
+td.Miercoles#Miercoles {
+    color: rgb(40, 241, 0);
+}
+
+#Jueves {
+    color: rgb(255, 251, 0);
+}
+
+#Viernes {
+    color: #10a502;
+}
+
+.Legislacion {
+    color: rgb(206, 56, 56);
+}
+
+.Programacion {
+    color: rgb(184, 0, 147);
+}
+
+.APT {
+    color: rgb(114, 1, 1);
+}
+
+td.Ingles {
+    color: rgb(251, 255, 0);
+}
+
+.Matematica {
+    color: rgb(241, 43, 43);
+}
+
+.Electiva {
+    color: rgb(0, 250, 217);
+}
+
+.Redes_informaticas {
+    color: rgb(2, 121, 2);
+}
+
+.Matematica_cts {
+    color: rgb(250, 0, 187);
+}
+.Base_de_Datos {
+    color: rgb(5, 1, 255);
+}
+.Historia_Economica {
+    color: rgb(29, 0, 66);
+}
+
+.Sistemas_Operativos {
+    color: rgb(146, 146, 146);
+}
+
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
